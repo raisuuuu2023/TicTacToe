@@ -32,6 +32,7 @@ body{
     box-shadow: 0 0 1rem rgba(0,0, 0.1);
     font-size: 8vmin;
     color: rgb(70, 18, 18);
+    background-color: #ffffc7;
  }
  #reset-bttn{
     padding: 1rem;
@@ -39,4 +40,28 @@ body{
     background-color: rgb(16, 14, 14);
     color: rgb(237, 227, 227);
     border-radius: 1rem;
+    border: none;
+ }
+ #new-bttn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: rgb(16, 14, 14);
+    color: rgb(237, 227, 227);
+    border-radius: 1rem;
+    border: none;
+ }
+ #msg{
+    color: #0e0e0d;
+    font-size: 7vmin;
+ }
+ .msg-container{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+ }
+ .hide{
+    display: none;
  }
